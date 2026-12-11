@@ -563,5 +563,3 @@ db.setup()
     console.error("Could not start:", error.message);
     process.exit(1);
   });
-
- 
